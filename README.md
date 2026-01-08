@@ -96,17 +96,12 @@ git clone https://github.com/YOUR_USERNAME/DoctorAppointment.git
 
 4. Install on device/emulator
 
-## 📸 Screenshots
-
-| Login | Home | Doctors | Booking |
-|-------|------|---------|---------|
-| Sign in screen | Dashboard | Doctor list | Book appointment |
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Awad Ahmad**
 - Semester Project
 
-## 📄 License
+
 
 This project is for educational purposes.
