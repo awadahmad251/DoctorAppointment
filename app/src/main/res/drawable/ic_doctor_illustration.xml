@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+    
+    <!-- Doctor Body -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M100,180 L70,180 L70,120 C70,100 80,90 100,90 C120,90 130,100 130,120 L130,180 L100,180"/>
+    
+    <!-- Doctor Head -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M100,85m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0"/>
+    
+    <!-- Stethoscope -->
+    <path
+        android:strokeColor="#1976D2"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M85,110 Q75,130 90,145"/>
+    
+    <!-- Medical Cross on coat -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,130 L105,130 L105,140 L95,140 Z M92,133 L108,133 L108,137 L92,137 Z"/>
+    
+    <!-- Hair -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M75,75 Q80,55 100,55 Q120,55 125,75 Q115,65 100,65 Q85,65 75,75"/>
+</vector>

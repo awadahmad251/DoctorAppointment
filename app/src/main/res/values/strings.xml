@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Doctor Appointment</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Book Your Doctor Appointment</string>
+    
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    
+    <!-- Home Screen -->
+    <string name="hello_user">Hello, User!</string>
+    <string name="find_doctor">Find Your Doctor</string>
+    <string name="search_hint">Search doctors, specializations...</string>
+    <string name="categories">Categories</string>
+    <string name="top_doctors">Top Doctors</string>
+    <string name="see_all">See All</string>
+    
+    <!-- Doctor Detail -->
+    <string name="about">About</string>
+    <string name="patients">Patients</string>
+    <string name="experience">Experience</string>
+    <string name="rating">Rating</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="available_slots">Available Slots</string>
+    
+    <!-- Categories -->
+    <string name="general">General</string>
+    <string name="dentist">Dentist</string>
+    <string name="eye">Eye Specialist</string>
+    <string name="heart">Cardiologist</string>
+</resources>
